@@ -174,7 +174,7 @@ function renderArticles(){
         ${players?'<p class="by">'+players+'</p>':''}
         <div class="btns">
           <a class="b main" href="articles/${a.slug}.html">Read online</a>
-          ${hasEpub?'<a class="b" href="articles/'+a.slug+'.epub" download>Download EPUB</a>':''}
+          ${hasEpub?'<a class="b" href="articles/'+a.slug+'.epub?v=2" download>Download EPUB</a>':''}
         </div>
       </div>`;
     list.appendChild(el);
